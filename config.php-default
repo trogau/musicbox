@@ -1,0 +1,8 @@
+<?php
+// --- CONFIGURATION ---
+// Template only. Copy this file to config.php and replace the placeholders
+// with your real Dropbox app credentials. NEVER commit config.php.
+$appKey       = 'your-dropbox-app-key';
+$appSecret    = 'your-dropbox-app-secret';
+$refreshToken = 'your-dropbox-refresh-token';
+$authCode     = 'your-oauth-auth-code';
